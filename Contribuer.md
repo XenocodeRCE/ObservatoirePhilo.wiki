@@ -18,7 +18,7 @@
 ## Ressources
 
 - [Guide du contributeur](../CONTRIBUTING.md)
-- [Modèle pour proposer une question](../.github/ISSUE_TEMPLATE/proposer_question.md)
+- [Modèle pour proposer une question](../issues)
 
 ---
 
