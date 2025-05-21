@@ -1,12 +1,13 @@
 # Contribuer à ObservatoirePhilo
 
 ## Comment contribuer ?
-
-1. **Suggérer une nouvelle question**
+1. **Participer au sondage** 
+   - [https://philo-lycee.fr/ObservatoirePhilo/](https://philo-lycee.fr/ObservatoirePhilo/)
+2. **Suggérer une nouvelle question**
    - Utilisez le modèle d’issue « Proposer une question » sur GitHub.
-2. **Corriger ou améliorer le code**
+3. **Corriger ou améliorer le code**
    - Forkez le repo, proposez vos modifications via une pull request.
-3. **Analyser les données**
+4. **Analyser les données**
    - Téléchargez les données open data, proposez des visualisations ou analyses.
 
 ## Règles de contribution
